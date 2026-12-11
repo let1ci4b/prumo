@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Menu de acessibilidade: aplica as escolhas antes de desenhar a página. Não editar. -->
+  <script>
+    (function(){var d=document.documentElement,a={};d.classList.add('js');try{a=JSON.parse(localStorage.getItem('acess')||'{}')}catch(e){}
+    if(a.fs)d.style.setProperty('--fs',a.fs);['legivel','espaco','links'].forEach(function(k){if(a[k])d.classList.add(k)});if(a.contraste||(a.contraste===undefined&&matchMedia('(prefers-contrast: more)').matches))d.classList.add('contraste');
+    if(a.parado)d.classList.add('pausado');if(a.parado||matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('reduzido');})();
+  </script>
+  <!-- Página /bio: o link da bio do Instagram (no lugar do Linktree). Fica fora do Google (noindex) e fora do sitemap.xml.
+       Padrão: 02_PADROES\SITES\padrao-de-todo-site.md, seção "Página /bio". -->
+  <title>Prumo Fisioterapia · links</title>
+  <meta name="description" content="Os links da Prumo Fisioterapia: marcar avaliação, o que eu trato, atendimento em casa, como chegar e o site completo.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#F5F3EE">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Prumo Fisioterapia">
+  <meta property="og:title" content="Prumo Fisioterapia · links">
+  <meta property="og:description" content="Marcar avaliação, o que eu trato, atendimento em casa, como chegar e o site completo.">
+  <meta property="og:url" content="https://prumo.pages.dev/bio">
+  <meta property="og:image" content="https://prumo.pages.dev/compartilhar.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Prumo Fisioterapia: consultório claro com maca de madeira e a frase Para o seu corpo voltar ao prumo.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="css/estilo.css?v=1">
+  <style>
+    /* Página /bio: só usa as cores e medidas do bloco 1 do estilo.css */
+    .bio{min-height:100vh;display:grid;align-content:center;justify-items:center;gap:var(--e3);max-width:540px;margin:0 auto;padding:var(--e8) var(--e3) var(--e4);text-align:center}
+    .bio-logo{width:min(200px,55vw);height:auto}
+    .bio h1{font:500 calc(clamp(28px,7vw,36px) * var(--fs,1))/1.15 var(--f-titulo)}
+    .bio-frase{color:var(--texto-suave);max-width:34ch}
+    .bio-links{display:grid;gap:12px;width:100%;list-style:none;padding:0;margin:0}
+    .bio-link{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:12px 20px;border:2px solid var(--destaque);border-radius:var(--r-botao);color:var(--destaque);background:var(--fundo);font:600 calc(17px * var(--fs,1))/1.25 var(--f-texto);text-decoration:none;transition:background-color .2s}
+    .bio-link:hover{background:var(--fundo-2)}
+    .bio-link--principal{background:var(--destaque);color:var(--sobre-destaque)}
+    .bio-link--principal:hover{background:var(--destaque-escura)}
+    .bio-info{font-size:calc(15px * var(--fs,1));line-height:1.5;color:var(--texto-suave)}
+    .bio-rodape{max-width:540px;margin:0 auto;padding:0 var(--e3) 112px;text-align:center;font-size:calc(14px * var(--fs,1));line-height:1.5;color:var(--texto-suave)}
+    .bio-rodape a{display:inline-block;padding:10px 4px;color:inherit}
+  </style>
+</head>
+<body id="topo" data-whats="5548984395620" data-msg="Oi, Letícia! Vi a página de links da Prumo no seu portfólio e quero um site assim.">
+  <a class="pular-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <main class="bio" id="conteudo" tabindex="-1">
+    <img class="bio-logo" src="img/logo.svg" alt="" width="240" height="73">
+    <h1>Prumo Fisioterapia</h1>
+    <p class="bio-frase">Fisioterapia ortopédica e postural, no consultório ou na sua casa.</p>
+    <!-- Até 6 links. O primeiro é a ação principal do site. Link para fora: avisar "(abre ...)" no span .sr. -->
+    <ul class="bio-links">
+      <li><a class="bio-link bio-link--principal js-whats" href="https://wa.me/5548984395620" target="_blank" rel="noopener">Marcar avaliação pelo WhatsApp<span class="sr"> (abre o WhatsApp)</span></a></li>
+      <li><a class="bio-link" href="index.html#trato">O que eu trato</a></li>
+      <li><a class="bio-link" href="index.html#atendimento">Atendimento em casa</a></li>
+      <li><a class="bio-link" href="https://www.google.com/maps/search/?api=1&amp;query=Centro+Florian%C3%B3polis+SC" target="_blank" rel="noopener">Como chegar<span class="sr"> (abre o Google Maps)</span></a></li>
+      <li><a class="bio-link" href="index.html">Ver o site completo</a></li>
+    </ul>
+    <p class="bio-info">Seg. a sex. 8h–19h<br>Sáb. 8h–12h<br>Rua Exemplo, 100, sala 2, Centro, Florianópolis (SC)</p>
+  </main>
+
+  <footer class="bio-rodape">
+    <p>Exemplo fictício de portfólio.</p>
+    <p><a href="acessibilidade.html">Acessibilidade</a> · <a href="privacidade.html">Privacidade</a> · <a href="https://portfolio-85x.pages.dev/">Site por Letícia Beatriz</a></p>
+  </footer>
+  <script type="module" src="js/principal.js?v=1"></script>
+</body>
+</html>
