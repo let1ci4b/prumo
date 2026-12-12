@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://prumo.pages.dev/sitemap.xml
+Sitemap: https://prumo-dmx.pages.dev/sitemap.xml

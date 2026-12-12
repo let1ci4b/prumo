@@ -6,7 +6,7 @@
 
 Site de uma fisioterapeuta que atende no consultório e em casa: o exemplo do **site para o seu negócio**, o pacote base, sem nenhum adicional.
 
-[Ver o site](https://prumo.pages.dev/) · [Declaração de acessibilidade](https://prumo.pages.dev/acessibilidade.html) · [Privacidade](https://prumo.pages.dev/privacidade.html)
+[Ver o site](https://prumo-dmx.pages.dev/) · [Declaração de acessibilidade](https://prumo-dmx.pages.dev/acessibilidade.html) · [Privacidade](https://prumo-dmx.pages.dev/privacidade.html)
 
 ![Status: no ar](https://img.shields.io/badge/status-no%20ar-2F5D50)
 ![WCAG 2.2 AA](https://img.shields.io/badge/WCAG-2.2%20AA-1F1D1B)
@@ -29,7 +29,7 @@ Site de uma fisioterapeuta que atende no consultório e em casa: o exemplo do **
 | **Tipo** | Site para o seu negócio (R$ 690, ou R$ 520 na promoção): uma página, o início e mais 5 partes, ferramentas Essencial |
 | **Público** | Adultos com dor nas costas, no pescoço ou nas articulações, quem se recupera de cirurgia e pessoas mais velhas que preferem atendimento em casa |
 | **Versão** | 1.0 · dezembro de 2026 |
-| **Feito por** | [Letícia Beatriz](https://portfolio-85x.pages.dev/) |
+| **Feito por** | [Letícia Beatriz](https://leticiabeatriz.dev.br/) |
 
 ## Destaques
 
@@ -114,4 +114,4 @@ No Cloudflare Pages, com **Connect to Git** ligado a este repositório: Framewor
 
 Design, código e conteúdo: Letícia Beatriz. Fontes: Archivo e IBM Plex Mono (SIL OFL). Imagens ilustrativas geradas com IA (Gemini).
 
-<div align="center"><sub>Feito com acessibilidade desde o começo · <a href="https://portfolio-85x.pages.dev/">Letícia Beatriz</a></sub></div>
+<div align="center"><sub>Feito com acessibilidade desde o começo · <a href="https://leticiabeatriz.dev.br/">Letícia Beatriz</a></sub></div>
