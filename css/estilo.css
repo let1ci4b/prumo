@@ -117,7 +117,8 @@ html.reduzido .topo::after{display:none}
 
 /* início */
 .inicio{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(40px,6vw,96px);align-items:center;min-height:min(100svh,880px);padding:calc(var(--topo) + 32px) max(var(--lateral),calc((100% - var(--max)) / 2)) var(--e5)}
-.inicio .h1{margin-top:var(--e1);font-size:calc(min(7vw,10.5svh,104px) * var(--fs,1))}
+.inicio .h1{margin-top:var(--e1)}
+@media (min-width:1024px){.inicio .h1{font-size:calc(min(7vw,10.5svh,104px) * var(--fs,1))}}
 .inicio-corpo{max-width:36ch;margin-top:var(--e3);font-size:calc(clamp(18px,1.4vw,20px) * var(--fs,1))}
 .inicio-acoes{display:flex;flex-wrap:wrap;align-items:center;gap:var(--e2) var(--e4);margin-top:var(--e4)}
 .inicio-foto{justify-self:end;width:min(100%,calc((100svh - var(--topo) - 140px) * .8))}
