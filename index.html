@@ -13,7 +13,7 @@
   <meta name="description" content="Fisioterapia para dor nas costas, pescoço, joelho e recuperação de cirurgia, no consultório ou em casa, na Grande Florianópolis.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://prumo.pages.dev/">
-  <meta name="theme-color" content="#F5F3EE">
+  <meta name="theme-color" content="#FBFAF6">
   <link rel="icon" href="favicon.ico" sizes="48x48">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -44,19 +44,15 @@
        {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "12:00"}]}
   ]}
   </script>
-  <link rel="preload" href="fontes/newsreader-500.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" href="img/inicio-consultorio.webp" imagesrcset="img/inicio-consultorio-560.webp 560w, img/inicio-consultorio.webp 895w" imagesizes="(max-width: 1023px) 100vw, 46vw">
+  <link rel="preload" href="fontes/archivo-variavel.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="img/consultorio-sessao.webp" imagesrcset="img/consultorio-sessao-720.webp 720w, img/consultorio-sessao.webp 1248w" imagesizes="(max-width: 1023px) 100vw, 46vw">
   <link rel="stylesheet" href="css/estilo.css?v=1">
 </head>
 <body id="topo" data-whats="5548984395620" data-msg="Oi, Letícia! Vi o site da Prumo no seu portfólio e quero um site assim.">
   <a class="pular-link" href="#conteudo">Pular para o conteúdo</a>
 
-  <svg width="0" height="0" class="sr" aria-hidden="true" focusable="false">
-    <symbol id="prumo" viewBox="0 0 20 100" preserveAspectRatio="xMidYMax meet"><rect x="9" y="0" width="2" height="78" rx="1"/><path d="M10 74c4.5 4.6 8 9.4 8 13.5a8 8 0 0 1-16 0c0-4.1 3.5-8.9 8-13.5z"/></symbol>
-  </svg>
-
   <header class="topo">
-    <a class="topo-logo" href="#inicio"><img src="img/logo.svg" alt="Prumo Fisioterapia — início" width="240" height="73"></a>
+    <a class="topo-logo" href="#inicio"><img src="img/logo.svg" alt="Prumo Fisioterapia — início" width="174" height="60"></a>
     <nav class="topo-nav" aria-label="Seções">
       <ul>
         <li><a href="#trato">O que eu trato</a></li>
@@ -73,18 +69,24 @@
     <!-- INÍCIO (não conta no limite de 5 partes) -->
     <section class="inicio" id="inicio" aria-labelledby="titulo-inicio">
       <div class="inicio-texto">
-        <svg class="prumo prumo--abertura" aria-hidden="true" focusable="false"><use href="#prumo"/></svg>
-        <p class="rotulo">Fisioterapia ortopédica e postural</p>
-        <h1 id="titulo-inicio" class="h1">Para o seu corpo voltar ao <em>prumo</em>.</h1>
-        <p class="inicio-corpo">Atendimento no consultório, no Centro de Florianópolis, ou na sua casa. Primeiro eu entendo o que dói e por quê; depois a gente monta o caminho junto.</p>
+        <p class="ficha"><span>Fisioterapia ortopédica e postural</span><span>Florianópolis · SC</span></p>
+        <h1 id="titulo-inicio" class="h1">Seu corpo de volta ao <span class="fita-texto">prumo</span>.</h1>
+        <p class="inicio-corpo">Atendimento no consultório, no Centro, ou na sua casa. Primeiro eu meço o que dói e por quê; depois a gente monta o caminho junto.</p>
         <div class="inicio-acoes">
           <a class="botao js-whats" href="https://wa.me/5548984395620" target="_blank" rel="noopener">Marcar avaliação pelo WhatsApp<span class="sr"> (abre o WhatsApp)</span><span class="seta" aria-hidden="true">→</span></a>
           <a class="link" href="#trato">Ver o que eu trato</a>
         </div>
-        <p class="registro">Helena Duarte · CREFITO-10 000000-F (número de exemplo)</p>
+        <p class="ficha ficha--fim"><span>Helena Duarte</span><span>CREFITO-10 000000-F (número de exemplo)</span></p>
       </div>
-      <figure class="foto inicio-foto">
-        <img src="img/inicio-consultorio.webp" srcset="img/inicio-consultorio-560.webp 560w, img/inicio-consultorio.webp 895w" sizes="(max-width: 1023px) 100vw, 46vw" width="895" height="1120" fetchpriority="high" alt="Consultório claro com uma maca de madeira, toalha verde-clara dobrada, banquinho, planta num vaso de barro e cortina de linho na janela.">
+      <figure class="foto colada inicio-foto">
+        <span class="quadro">
+          <img src="img/consultorio-sessao.webp" srcset="img/consultorio-sessao-720.webp 720w, img/consultorio-sessao.webp 1248w" sizes="(max-width: 1023px) 100vw, 46vw" width="1248" height="832" fetchpriority="high" alt="Mãos da fisioterapeuta guiando o alongamento do ombro de uma paciente deitada de lado na maca.">
+          <svg class="gonio" viewBox="0 0 1248 832" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <line x1="630" y1="262" x2="290" y2="131"/><line x1="630" y1="262" x2="1040" y2="319"/>
+            <path d="M738.9 277.3A110 110 0 0 0 527.6 221.9"/><circle cx="630" cy="262" r="9"/>
+          </svg>
+          <span class="gonio-etiqueta" aria-hidden="true">ombro · 167°</span>
+        </span>
         <figcaption>Imagem ilustrativa.</figcaption>
       </figure>
     </section>
@@ -92,41 +94,46 @@
 
     <!-- 1. O QUE EU TRATO -->
     <section class="trato" id="trato" aria-labelledby="titulo-trato">
-      <div class="trato-cabeca">
-        <h2 id="titulo-trato" class="h2">O que eu <em>trato</em></h2>
-        <p class="trato-frase">Se alguma destas situações faz parte do seu dia, dá para cuidar.</p>
+      <div class="cabeca">
+        <p class="ficha"><span>01</span><span>Avaliação</span></p>
+        <h2 id="titulo-trato" class="h2">O que eu trato</h2>
+        <p class="cabeca-frase">Se alguma destas situações faz parte do seu dia, dá para cuidar.</p>
       </div>
-      <ul class="lista-trato">
-        <li><h3 class="h3">Dor nas costas e no pescoço</h3><p>Aquela que piora no fim do dia ou depois de muito tempo sentado.</p></li>
-        <li><h3 class="h3">Joelho e ombro</h3><p>Dor para subir escada, levantar o braço ou voltar a treinar.</p></li>
-        <li><h3 class="h3">Recuperação de cirurgia</h3><p>Voltar a andar, dobrar e ter força com segurança, no ritmo certo.</p></li>
-        <li><h3 class="h3">Postura no trabalho</h3><p>Ajustes simples na rotina para o corpo não pagar a conta.</p></li>
-        <li><h3 class="h3">Equilíbrio para pessoas mais velhas</h3><p>Exercícios para andar com mais firmeza e evitar quedas.</p></li>
-        <li><h3 class="h3">Lesões do esporte</h3><p>Entorse, distensão e o caminho de volta para a atividade.</p></li>
-      </ul>
+      <ol class="lista-trato">
+        <li><span class="regiao">Coluna</span><h3 class="h3">Dor nas costas e no pescoço</h3><p>Aquela que piora no fim do dia ou depois de muito tempo sentado.</p></li>
+        <li><span class="regiao">Articulações</span><h3 class="h3">Joelho e ombro</h3><p>Dor para subir escada, levantar o braço ou voltar a treinar.</p></li>
+        <li><span class="regiao">Pós-operatório</span><h3 class="h3">Recuperação de cirurgia</h3><p>Voltar a andar, dobrar e ter força com segurança, no ritmo certo.</p></li>
+        <li><span class="regiao">Rotina</span><h3 class="h3">Postura no trabalho</h3><p>Ajustes simples na rotina para o corpo não pagar a conta.</p></li>
+        <li><span class="regiao">60+</span><h3 class="h3">Equilíbrio para pessoas mais velhas</h3><p>Exercícios para andar com mais firmeza e evitar quedas.</p></li>
+        <li><span class="regiao">Esporte</span><h3 class="h3">Lesões do esporte</h3><p>Entorse, distensão e o caminho de volta para a atividade.</p></li>
+      </ol>
       <p class="nota-pequena trato-nota">Cada caso é avaliado na primeira consulta. A fisioterapia não substitui o acompanhamento médico.</p>
     </section>
 
-    <div class="divisa" aria-hidden="true"><svg class="prumo prumo--divisa" focusable="false"><use href="#prumo"/></svg></div>
-
     <!-- 2. COMO É A PRIMEIRA CONSULTA -->
     <section class="consulta faixa-2" id="consulta" aria-labelledby="titulo-consulta">
-      <h2 id="titulo-consulta" class="h2">Como é a primeira <em>consulta</em></h2>
+      <div class="cabeca">
+        <p class="ficha"><span>02</span><span>Primeira consulta</span></p>
+        <h2 id="titulo-consulta" class="h2">Como é a primeira consulta</h2>
+      </div>
       <ol class="passos">
-        <li><span class="passo-num" aria-hidden="true">1</span><h3 class="h3">Conversa e avaliação</h3><p>Você conta o que sente, desde quando e o que piora. Eu avalio movimento, força e postura.</p></li>
-        <li><span class="passo-num" aria-hidden="true">2</span><h3 class="h3">Plano de tratamento</h3><p>Explico o que encontrei, em palavras simples, e quantas sessões devem ser necessárias.</p></li>
-        <li><span class="passo-num" aria-hidden="true">3</span><h3 class="h3">Acompanhamento</h3><p>Exercícios para fazer em casa e ajustes a cada sessão, conforme a sua evolução.</p></li>
+        <li><span class="passo-num" aria-hidden="true">0–20 min</span><h3 class="h3">Conversa e avaliação</h3><p>Você conta o que sente, desde quando e o que piora. Eu avalio movimento, força e postura.</p></li>
+        <li><span class="passo-num" aria-hidden="true">20–45 min</span><h3 class="h3">Plano de tratamento</h3><p>Explico o que encontrei, em palavras simples, e quantas sessões devem ser necessárias.</p></li>
+        <li><span class="passo-num" aria-hidden="true">45–60 min</span><h3 class="h3">Primeiros exercícios</h3><p>Você já sai com exercícios para fazer em casa, e a cada sessão a gente ajusta conforme a sua evolução.</p></li>
       </ol>
-      <p class="consulta-nota">A primeira consulta dura cerca de 60 minutos. Leve exames e receitas, se tiver.</p>
+      <p class="consulta-nota"><span class="fita-texto fita-texto--azul">A primeira consulta dura cerca de 60 minutos.</span> Leve exames e receitas, se tiver.</p>
     </section>
 
     <!-- 3. NO CONSULTÓRIO OU EM CASA -->
     <section class="atendimento" id="atendimento" aria-labelledby="titulo-atendimento">
-      <h2 id="titulo-atendimento" class="h2">No consultório ou na sua <em>casa</em></h2>
+      <div class="cabeca">
+        <p class="ficha"><span>03</span><span>Atendimento</span></p>
+        <h2 id="titulo-atendimento" class="h2">No consultório ou na sua casa</h2>
+      </div>
       <div class="atend-grade">
         <article class="atend">
-          <figure class="foto">
-            <img src="img/consultorio-sessao.webp" srcset="img/consultorio-sessao-720.webp 720w, img/consultorio-sessao.webp 1248w" sizes="(max-width: 767px) 100vw, 45vw" width="1248" height="832" loading="lazy" decoding="async" alt="Mãos da fisioterapeuta guiando o alongamento do ombro de uma paciente deitada de lado na maca.">
+          <figure class="foto colada colada--esq">
+            <span class="quadro"><img src="img/inicio-consultorio.webp" srcset="img/inicio-consultorio-560.webp 560w, img/inicio-consultorio.webp 895w" sizes="(max-width: 767px) 100vw, 40vw" width="895" height="1120" loading="lazy" decoding="async" alt="Consultório claro com uma maca de madeira, toalha verde-clara dobrada, banquinho, planta num vaso de barro e cortina de linho na janela."></span>
             <figcaption>Imagem ilustrativa.</figcaption>
           </figure>
           <h3 class="h3">No consultório</h3>
@@ -138,8 +145,8 @@
           <p class="atend-valor"><strong>R$ 150</strong> por sessão <span>(valor de exemplo)</span></p>
         </article>
         <article class="atend">
-          <figure class="foto">
-            <img src="img/casa-sessao.webp" srcset="img/casa-sessao-720.webp 720w, img/casa-sessao.webp 1248w" sizes="(max-width: 767px) 100vw, 45vw" width="1248" height="832" loading="lazy" decoding="async" alt="Numa sala de casa, uma senhora faz um exercício de equilíbrio segurando o encosto de uma cadeira de madeira, com a fisioterapeuta ao lado, apoiando o ombro dela.">
+          <figure class="foto colada colada--dir">
+            <span class="quadro"><img src="img/casa-sessao.webp" srcset="img/casa-sessao-720.webp 720w, img/casa-sessao.webp 1248w" sizes="(max-width: 767px) 100vw, 40vw" width="1248" height="832" loading="lazy" decoding="async" alt="Numa sala de casa, uma senhora faz um exercício de equilíbrio segurando o encosto de uma cadeira de madeira, com a fisioterapeuta ao lado, apoiando o ombro dela."></span>
             <figcaption>Imagem ilustrativa.</figcaption>
           </figure>
           <h3 class="h3">Na sua casa</h3>
@@ -157,36 +164,35 @@
       </div>
     </section>
 
-    <div class="divisa" aria-hidden="true"><svg class="prumo prumo--divisa" focusable="false"><use href="#prumo"/></svg></div>
-
     <!-- 4. SOBRE A HELENA -->
     <section class="sobre" id="sobre" aria-labelledby="titulo-sobre">
-      <figure class="foto sobre-foto">
-        <img src="img/helena-retrato.webp" width="895" height="1120" loading="lazy" decoding="async" alt="Retrato da fisioterapeuta Helena, de cabelo escuro ondulado na altura dos ombros e blusa clara, sorrindo no consultório.">
+      <figure class="foto colada colada--retrato sobre-foto">
+        <span class="quadro"><img src="img/helena-retrato.webp" width="895" height="1120" loading="lazy" decoding="async" alt="Retrato da fisioterapeuta Helena, de cabelo escuro ondulado na altura dos ombros e blusa clara, sorrindo no consultório."></span>
         <figcaption>Imagem ilustrativa. Helena é uma personagem fictícia.</figcaption>
       </figure>
       <div class="sobre-texto">
-        <p class="rotulo">Sobre</p>
-        <h2 id="titulo-sobre" class="h2">Oi, eu sou a <em>Helena</em>.</h2>
+        <p class="ficha"><span>04</span><span>Sobre</span></p>
+        <h2 id="titulo-sobre" class="h2">Oi, eu sou a Helena.</h2>
         <p>Sou fisioterapeuta, com especialização em fisioterapia ortopédica e traumatológica.</p>
         <p>Comecei a atender em casa quando percebi quanta gente deixava de se tratar porque não conseguia chegar até o consultório. Hoje divido a semana entre os dois.</p>
-        <p>Meu jeito de trabalhar é simples: escutar com calma, explicar o que está acontecendo e montar um plano que caiba na sua rotina.</p>
-        <p class="sobre-registro">Helena Duarte · Fisioterapeuta<br>CREFITO-10 000000-F (número de exemplo)</p>
+        <p>Meu jeito de trabalhar é simples: escutar com calma, medir antes de decidir, explicar o que está acontecendo e montar um plano que caiba na sua rotina.</p>
+        <p class="sobre-registro">Helena Duarte · Fisioterapeuta · CREFITO-10 000000-F (número de exemplo)</p>
       </div>
     </section>
 
     <!-- 5. CONTATO E HORÁRIOS -->
-    <section class="contato faixa-2" id="contato" aria-labelledby="titulo-contato">
+    <section class="contato" id="contato" aria-labelledby="titulo-contato">
       <div class="contato-chamada">
-        <h2 id="titulo-contato" class="h2">Vamos marcar a sua <em>avaliação</em>?</h2>
+        <p class="ficha"><span>05</span><span>Contato</span></p>
+        <h2 id="titulo-contato" class="h2">Vamos marcar a sua avaliação?</h2>
         <p>Me chama no WhatsApp e conta rapidinho o que está sentindo. Eu respondo no mesmo dia, em horário de atendimento.</p>
-        <a class="botao js-whats" href="https://wa.me/5548984395620" target="_blank" rel="noopener">Marcar avaliação pelo WhatsApp<span class="sr"> (abre o WhatsApp)</span><span class="seta" aria-hidden="true">→</span></a>
+        <a class="botao botao-claro js-whats" href="https://wa.me/5548984395620" target="_blank" rel="noopener">Marcar avaliação pelo WhatsApp<span class="sr"> (abre o WhatsApp)</span><span class="seta" aria-hidden="true">→</span></a>
         <p class="nota-pequena">WhatsApp (48) 98439-5620</p>
       </div>
       <dl class="contato-info">
         <div><dt>Endereço</dt><dd><address>Rua Exemplo, 100, sala 2, Centro<br>Florianópolis (SC) · endereço fictício</address><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Centro+Florian%C3%B3polis+SC" target="_blank" rel="noopener">Abrir no mapa<span class="sr"> (abre em outra aba)</span></a></dd></div>
         <div><dt>Horários</dt><dd>Segunda a sexta · 8h às 19h<br>Sábado · 8h às 12h</dd></div>
-        <div><dt>Atendimento em casa</dt><dd>Centro, Trindade, Córrego Grande, Estreito, Coqueiros e Kobrasol (exemplo)</dd></div>
+        <div><dt>Em casa</dt><dd>Centro, Trindade, Córrego Grande, Estreito, Coqueiros e Kobrasol (exemplo)</dd></div>
         <div><dt>Pagamento</dt><dd>Pix, débito ou crédito, com recibo para reembolso</dd></div>
       </dl>
     </section>
@@ -195,9 +201,9 @@
   <!-- Rodapé padrão (02_PADROES\SITES\padrao-rodape.md). Igual nas 4 páginas: mudou aqui, mude nas outras. -->
   <footer class="rodape">
     <div class="rodape-marca">
-      <img class="rodape-logo" src="img/logo-claro.svg" alt="Prumo Fisioterapia" width="240" height="73">
+      <img class="rodape-logo" src="img/logo-claro.svg" alt="Prumo Fisioterapia" width="174" height="60">
       <div class="rodape-chamada">
-        <p class="rodape-frase">Para o seu corpo voltar ao <em>prumo</em>.</p>
+        <p class="rodape-frase">Seu corpo de volta ao <span class="fita-texto">prumo</span>.</p>
         <a class="botao botao-claro js-whats" href="https://wa.me/5548984395620" target="_blank" rel="noopener">Marcar avaliação pelo WhatsApp<span class="sr"> (abre o WhatsApp)</span><span class="seta" aria-hidden="true">→</span></a>
       </div>
     </div>

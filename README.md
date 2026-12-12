@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="compartilhar.jpg" alt="Card da Prumo Fisioterapia: logo, a frase Para o seu corpo voltar ao prumo e a foto de um consultório claro com maca de madeira." width="720">
+<img src="compartilhar.jpg" alt="Card da Prumo Fisioterapia: logo, a frase Seu corpo de volta ao prumo e uma foto de alongamento de ombro com o ângulo medido." width="720">
 
 # Prumo Fisioterapia
 
@@ -19,7 +19,7 @@ Site de uma fisioterapeuta que atende no consultório e em casa: o exemplo do **
 
 ## Vitrine
 
-<img src="docs/vitrine.webp" alt="O site no computador e no celular: o fio de prumo terracota, o título Para o seu corpo voltar ao prumo, o botão Marcar avaliação pelo WhatsApp e a foto de um consultório claro.">
+<img src="docs/vitrine.webp" alt="O site no computador e no celular: o título Seu corpo de volta ao prumo com uma fita coral na palavra prumo, o botão azul Marcar avaliação pelo WhatsApp e uma foto colada com fitas, com o ângulo do ombro desenhado por cima.">
 
 ## Sobre o projeto
 
@@ -33,7 +33,8 @@ Site de uma fisioterapeuta que atende no consultório e em casa: o exemplo do **
 
 ## Destaques
 
-- **O fio de prumo:** a linha que os pedreiros usam para conferir se a parede está reta atravessa a página, no início, entre as partes e ligando os passos da primeira consulta. Parada, porque animação é adicional.
+- **Ficha de avaliação:** etiquetas em letra de máquina, numeração 01 a 05 e uma régua de 60 minutos na primeira consulta, como os papéis que a fisioterapeuta preenche.
+- **Fita e goniômetro:** fotos "coladas" com pedaços de fita colorida e, no início, o ângulo do ombro medido por cima da foto. Tudo em CSS e SVG, sem animação paga.
 - **Tudo o que a pessoa precisa para decidir:** o que ela trata, como é a primeira consulta, consultório ou em casa com valores à vista, quem é a profissional (com o CREFITO) e como marcar.
 - **Regras da área da saúde:** nenhuma promessa de resultado, nenhum antes e depois, registro profissional visível e imagens só de ambiente e exercício.
 - **Menu de acessibilidade:** tamanho do texto até 160%, alto contraste, parar animações, fonte mais legível, mais espaço entre linhas e links destacados.
@@ -42,8 +43,8 @@ Site de uma fisioterapeuta que atende no consultório e em casa: o exemplo do **
 
 | | |
 |---|---|
-| <img src="docs/consulta.webp" alt="Parte Como é a primeira consulta: três passos numerados ligados por uma linha terracota."> | <img src="docs/atendimento.webp" alt="Parte No consultório ou na sua casa: duas fotos lado a lado, o que inclui e o valor de cada atendimento."> |
-| Primeira consulta | Consultório ou em casa |
+| <img src="docs/trato.webp" alt="Parte O que eu trato: seis itens numerados em três colunas, cada um com uma etiqueta azul."> | <img src="docs/atendimento.webp" alt="Parte No consultório ou na sua casa: duas fotos coladas com fita, o que inclui e o valor de cada atendimento."> |
+| O que eu trato | Consultório ou em casa |
 
 ## Qualidade
 
@@ -64,7 +65,7 @@ Testes rodados em 11/12/2026, com a página servida localmente.
 | | |
 |---|---|
 | **Base** | HTML, CSS (Grid) e JavaScript puros, sem montagem |
-| **Fontes** | Newsreader (títulos) e Figtree (texto), do Google Fonts, licença SIL Open Font License, hospedadas junto do site |
+| **Fontes** | Archivo (títulos e texto, variável) e IBM Plex Mono (etiquetas), licença SIL Open Font License, hospedadas junto do site |
 | **Hospedagem** | Cloudflare Pages |
 | **Métricas** | Cloudflare Web Analytics (sem cookies) |
 
@@ -98,7 +99,7 @@ css/estilo.css         visual (marca no começo do arquivo)
 js/principal.js        WhatsApp, barra do topo e ano do rodapé
 js/acessibilidade.js   menu de acessibilidade (padrão)
 img/                   logo e fotos
-fontes/                Newsreader e Figtree (woff2)
+fontes/                Archivo e IBM Plex Mono (woff2)
 bio.html               página de links para a bio do Instagram
 docs/                  imagens deste README
 _headers               cache e segurança (Cloudflare)
@@ -111,6 +112,6 @@ No Cloudflare Pages, com **Connect to Git** ligado a este repositório: Framewor
 
 ## Créditos
 
-Design, código e conteúdo: Letícia Beatriz. Fontes: Newsreader e Figtree (SIL OFL). Imagens ilustrativas geradas com IA (Gemini).
+Design, código e conteúdo: Letícia Beatriz. Fontes: Archivo e IBM Plex Mono (SIL OFL). Imagens ilustrativas geradas com IA (Gemini).
 
 <div align="center"><sub>Feito com acessibilidade desde o começo · <a href="https://portfolio-85x.pages.dev/">Letícia Beatriz</a></sub></div>
